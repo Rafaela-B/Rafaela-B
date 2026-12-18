@@ -1,15 +1,15 @@
-# Olá! Eu sou Rafaela Borges 👋
+# Olá! Eu sou Rafaela Borges 
 
 Estudante de Ciência da Computação no IFMF, focado em desenvolvimento web e construção de interfaces modernas.
 
-### 🛠️ Tecnologias que estou estudando
+### Tecnologias que estou estudando
 ![JavaScript](https://shields.io)
 ![React](https://shields.io)
 ![C](https://shields.io)
 
 ---
 
-### 🚀 Portfólio de Projetos (Desenvolvimento Web)
+###  Portfólio de Projetos (Desenvolvimento Web)
 
 
 | Projeto | Tecnologias 
