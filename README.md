@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F75C7E,100:FFB86C&height=180&section=header&text=Rafaela%20Borges&fontSize=45&fontColor=ffffff&animation=fadeIn" width="100%"/>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=550&lines=Ol%C3%A1!+Eu+sou+Rafaela+Borges;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;JavaScript+%7C+React+%7C+C" alt="Olá! Eu sou Rafaela Borges"/>
 
 </div>
@@ -16,19 +14,6 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na gra
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,react,c,git,github,vscode" alt="JavaScript, React, C, Git, GitHub e VS Code"/>
-</div>
-
----
-
-### Minhas estatísticas
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rafaela-B&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaela-B&layout=compact&theme=radical&hide_border=true" alt="Linguagens mais usadas"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rafaela-B&theme=radical&hide_border=true" alt="Sequência de contribuições"/>
 </div>
 
 ---
