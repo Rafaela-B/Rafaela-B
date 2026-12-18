@@ -7,7 +7,7 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes da graduação, con
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=js,react,c,git,github,vscode&theme=dark" alt="JavaScript, React, C, Git, GitHub e VS Code"/>
+<img src="https://skillicons.dev/icons?i=js,react,c&theme=dark" alt="JavaScript, React, C"/>
 
 <br/><br/>
 
