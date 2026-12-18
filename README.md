@@ -12,8 +12,8 @@ Estudante de Ciência da Computação no IFMF, focado em desenvolvimento web e c
 ### 🚀 Portfólio de Projetos (Desenvolvimento Web)
 
 
-| Projeto | Tecnologias | Código | Site no Ar |
-| :--- | :--- | :---: | :---: |
+| Projeto | Tecnologias 
+| :--- | :--- 
 | **1. CRUD** | JavaScript Puro, HTML, CSS 
 | **2. Tabuada Interativa** | JavaScript Puro, Tailwind/Bootstrap 
 | **3. CRUD Avançado** | React, Redux, Flux, CSS Modules 
