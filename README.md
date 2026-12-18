@@ -6,6 +6,7 @@ Sou estudante de Ciência da Computação no IFMG. Antes de ingressar na gradua�
 ![JavaScript](img.shields.io/badge/https://shields.io)
 ![React](img.shields.io/badge/https://shields.io)
 ![C](img.shields.io/badge/https://shields.io)
+![Tecnologias](https://skillicons.dev)](https://skillicons.dev)
 
 ---
 
