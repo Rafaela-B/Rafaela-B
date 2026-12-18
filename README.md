@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá! Eu sou Rafaela Borges 👋
 
-<!--
-**Rafaela-B/Rafaela-B** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação no IFMF, focado em desenvolvimento web e construção de interfaces modernas.
 
-Here are some ideas to get you started:
+### 🛠️ Tecnologias que estou estudando
+![JavaScript](https://shields.io)
+![React](https://shields.io)
+![C](https://shields.io)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 Portfólio de Projetos (Desenvolvimento Web)
+
+
+| Projeto | Tecnologias | Código | Site no Ar |
+| :--- | :--- | :---: | :---: |
+| **1. CRUD** | JavaScript Puro, HTML, CSS 
+| **2. Tabuada Interativa** | JavaScript Puro, Tailwind/Bootstrap 
+| **3. CRUD Avançado** | React, Redux, Flux, CSS Modules 
+| **4. Consulta Localidades** | JavaScript Puro, API IBGE 
+| **5. Consulta Localidades React** | React, Web Services, API IBGE 
+
+---
+
+### 📫 Onde me encontrar
+* **LinkedIn:** Rafaela Borges(https://www.linkedin.com/in/rafaela-borges1/)
+* **E-mail:** rafasilvaka629@gmail.com
