@@ -1,30 +1,29 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F75C7E,100:FFB86C&height=180&section=header&fontColor=ffffff&animation=fadeIn" width="100%"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F75C7E&center=true&vCenter=true&width=550&lines=Ol%C3%A1!+Eu+sou+Rafaela+Borges;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;JavaScript+%7C+React+%7C+C" alt="Olá! Eu sou Rafaela Borges"/>
-
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&pause=1200&color=EBBCBA&center=true&vCenter=true&width=500&lines=Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;Apaixonada+por+criar+coisas+pr%C3%A1ticas;JavaScript+%E2%80%A2+React+%E2%80%A2+C" alt="Estudante de Ciência da Computação"/>
 </div>
 
-## Olá! Eu sou Rafaela Borges
+### Sobre mim
 
-Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na graduação, concluí o **Ensino Médio Técnico em Segurança do Trabalho** e uma formação complementar como **Auxiliar Veterinário**, experiências que me trouxeram organização, responsabilidade e facilidade para trabalhar em equipe. Hoje, dedico meus estudos à criação de aplicações práticas com **JavaScript, React e C**.
-
----
+- Estudante de **Ciência da Computação** no **IFMG**
+- Técnica em **Segurança do Trabalho**
+- Formação complementar como **Auxiliar Veterinário**
+- Organizada, responsável e gosto de trabalhar em equipe
+- Hoje estudo **JavaScript, React e C** para criar aplicações práticas
 
 ### Tecnologias que estou estudando
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,c,git,github,vscode" alt="JavaScript, React, C, Git, GitHub e VS Code"/>
-</div>
+<img src="https://skillicons.dev/icons?i=js,react,c,html,css,git,github,vscode&perline=8" alt="JavaScript, React, C, HTML, CSS, Git, GitHub e VS Code"/>
 
----
+### Minha jornada no GitHub
+
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafaela-B&show_icons=true&theme=rose_pine&hide_border=true" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaela-B&layout=compact&theme=rose_pine&hide_border=true" alt="Linguagens mais usadas"/>
+</div>
 
 ### Onde me encontrar
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/rafaela-borges1/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Rafaela%20Borges-F75C7E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:rafasilvaka629@gmail.com"><img src="https://img.shields.io/badge/E--mail-rafasilvaka629%40gmail.com-F75C7E?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
-</div>
+<a href="https://www.linkedin.com/in/rafaela-borges1/"><img src="https://img.shields.io/badge/LinkedIn-Rafaela%20Borges-EBBCBA?style=flat-square&logo=linkedin&logoColor=191724&labelColor=191724" alt="LinkedIn"/></a>
+<a href="mailto:rafasilvaka629@gmail.com"><img src="https://img.shields.io/badge/e--mail-rafasilvaka629%40gmail.com-EBBCBA?style=flat-square&logo=gmail&logoColor=191724&labelColor=191724" alt="E-mail"/></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB86C,100:F75C7E&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=191724&height=100&section=footer" width="100%"/>
