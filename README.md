@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E3440,100:5E81AC&height=180&section=header&fontColor=ECEFF4&descAlignY=72&descSize=16&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=88C0D0&center=true&vCenter=true&width=550&lines=Ol%C3%A1!+Eu+sou+Rafaela+Borges;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;JavaScript+%7C+React+%7C+C" alt="Olá! Eu sou Rafaela Borges"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=88C0D0&center=true&vCenter=true&width=550&lines=Ol%C3%A1!+Eu+sou+Rafaela+Borges;Estudante+de+Ci%C3%AAncia+da+Computa%C3%A7%C3%A3o;JavaScript+%7C+%7C+C" alt="Olá! Eu sou Rafaela Borges"/>
 
 </div>
 
