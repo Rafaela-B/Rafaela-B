@@ -6,8 +6,6 @@
 
 </div>
 
-# Olá! Eu sou Rafaela Borges
-
 Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na graduação, concluí o **Ensino Médio Técnico em Segurança do Trabalho** e uma formação complementar como **Auxiliar Veterinário**, experiências que me trouxeram organização, responsabilidade e facilidade para trabalhar em equipe. Hoje, dedico meus estudos à criação de aplicações práticas com **JavaScript, React e C**.
 
 ---
@@ -15,20 +13,7 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na gra
 ### Tecnologias que estou estudando
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,c,git,github,vscode&theme=dark" alt="JavaScript, React, C, Git, GitHub e VS Code"/>
-</div>
-
----
-
-### Minhas estatísticas
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafaela-B&show_icons=true&theme=nord&hide_border=true&count_private=true" alt="Estatísticas do GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaela-B&layout=compact&theme=nord&hide_border=true" alt="Linguagens mais usadas"/>
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Rafaela-B&hide_border=true&background=2E3440&ring=88C0D0&fire=88C0D0&currStreakLabel=88C0D0&stroke=4C566A&currStreakNum=ECEFF4&sideNums=ECEFF4&sideLabels=D8DEE9&dates=D8DEE9" alt="Sequência de contribuições"/>
+  <img src="https://skillicons.dev/icons?i=js,c&theme=dark" alt="JavaScript,C"/>
 </div>
 
 ---
