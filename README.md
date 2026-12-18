@@ -6,7 +6,7 @@
 
 </div>
 
-Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na graduação, concluí o **Ensino Médio Técnico em Segurança do Trabalho** e uma formação complementar como **Auxiliar Veterinário**, experiências que me trouxeram organização, responsabilidade e facilidade para trabalhar em equipe. Hoje, dedico meus estudos à criação de aplicações práticas com **JavaScript, React e C**.
+Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na graduação, concluí o **Ensino Médio Técnico em Segurança do Trabalho** e uma formação complementar como **Auxiliar Veterinário**, experiências que me trouxeram organização, responsabilidade e facilidade para trabalhar em equipe. Hoje, dedico meus estudos à criação de aplicações práticas com **JavaScript e C**.
 
 ---
 
