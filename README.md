@@ -9,19 +9,6 @@ Sou estudante de Ciência da Computação no IFMG. Antes de ingressar na gradua�
 
 ---
 
-###  Portfólio de Projetos (Desenvolvimento Web)
-
-
-| Projeto | Tecnologias 
-| :--- | :--- 
-| **1. CRUD** | JavaScript Puro, HTML, CSS 
-| **2. Tabuada Interativa** | JavaScript Puro, Tailwind/Bootstrap 
-| **3. CRUD Avançado** | React, Redux, Flux, CSS Modules 
-| **4. Consulta Localidades** | JavaScript Puro, API IBGE 
-| **5. Consulta Localidades React** | React, Web Services, API IBGE 
-
----
-
 ### Onde me encontrar
 * **LinkedIn:** Rafaela Borges(https://www.linkedin.com/in/rafaela-borges1/)
 * **E-mail:** rafasilvaka629@gmail.com
