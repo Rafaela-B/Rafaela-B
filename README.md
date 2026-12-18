@@ -11,13 +11,6 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes da graduação, con
 
 <br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Rafaela-B&show_icons=true&theme=nord&hide_border=true" alt="Estatísticas do GitHub"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rafaela-B&layout=compact&theme=nord&hide_border=true" alt="Linguagens mais usadas"/>
-
-<img src="https://streak-stats.demolab.com?user=Rafaela-B&hide_border=true&background=2E3440&ring=88C0D0&fire=88C0D0&currStreakLabel=88C0D0&stroke=4C566A&currStreakNum=ECEFF4&sideNums=ECEFF4&sideLabels=D8DEE9&dates=D8DEE9" alt="Sequência de contribuições"/>
-
-<br/><br/>
-
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafaela%20Borges-5E81AC?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaela-borges1/)
 [![E-mail](https://img.shields.io/badge/e--mail-rafasilvaka629%40gmail.com-5E81AC?style=flat-square&logo=gmail&logoColor=white)](mailto:rafasilvaka629@gmail.com)
 
