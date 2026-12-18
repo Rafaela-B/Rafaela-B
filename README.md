@@ -10,7 +10,7 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes de ingressar na gra
 
 ---
 
-### Tecnologias que estou estudando
+### Linguagens que estou estudando
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,c&theme=dark" alt="JavaScript,C"/>
