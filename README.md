@@ -18,7 +18,7 @@ Sou estudante de **Ciência da Computação no IFMG**. Antes da graduação, con
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafaela%20Borges/-5E81AC?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaela-borges1/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rafaela%20Borges-5E81AC?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rafaela-borges1/)
 [![E-mail](https://img.shields.io/badge/e--mail-rafasilvaka629%40gmail.com-5E81AC?style=flat-square&logo=gmail&logoColor=white)](mailto:rafasilvaka629@gmail.com)
 
 </div>
